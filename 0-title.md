@@ -1,0 +1,1 @@
+# From 20 to 24 LTS: Safe Way to Upgrade Ubuntu on DigitalOcean
